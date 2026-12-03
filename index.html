@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VALO Bingo — GoGoDuby</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><span class="brand">gogoduby<span class="accent">.</span></span><span class="edition">STREAM / 01</span></header>
+    <section class="intro"><h1>VALO<br>BINGO<span class="accent">.</span></h1><p>Mark a square when it happens in your game.</p></section>
+    <div class="stats"><span id="progress">0 / 24 completed</span><span id="score">0 bingos</span></div>
+    <div class="track"><div id="bar"></div></div>
+    <div class="letters" aria-hidden="true"><span>B</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+    <div id="board" aria-label="Bingo card"></div>
+    <p id="message" role="status"></p>
+    <div class="controls"><button id="reset">Reset card</button><button id="shuffle">New card ↗</button></div>
+    <footer>GoGoDuby <span>Unofficial Valorant fan project</span></footer>
+  </main>
+</body>
+</html>
